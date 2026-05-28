@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Etsy Image Downloader</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="popup-container">
+    <div class="header">
+      <h1>Etsy Image Downloader</h1>
+      <span class="version">v1.0</span>
+    </div>
+
+    <div class="status-section">
+      <div class="status-indicator" id="statusIndicator"></div>
+      <span id="statusText">Idle</span>
+    </div>
+
+    <div class="progress-section">
+      <div class="progress-bar-bg">
+        <div class="progress-bar-fill" id="progressBar"></div>
+      </div>
+      <span class="progress-text" id="progressText">0%</span>
+    </div>
+
+    <div class="stats">
+      <div class="stat-row">
+        <span>Shop:</span>
+        <span id="shopName">-</span>
+      </div>
+      <div class="stat-row">
+        <span>Products:</span>
+        <span id="productsStat">0 / 0</span>
+      </div>
+      <div class="stat-row">
+        <span>Images:</span>
+        <span id="imagesStat">0 / 0</span>
+      </div>
+      <div class="stat-row">
+        <span>Failed:</span>
+        <span id="failedStat">0</span>
+      </div>
+    </div>
+
+    <div class="actions">
+      <button id="stopBtn" class="btn btn-danger" disabled>Stop</button>
+    </div>
+
+    <div class="errors-section" id="errorsSection" style="display:none;">
+      <h3>Recent Errors</h3>
+      <ul id="errorsList"></ul>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

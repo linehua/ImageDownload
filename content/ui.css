@@ -1,0 +1,173 @@
+/* Etsy Image Downloader - Injected UI Styles */
+
+#etsy-dl-ext-container {
+  position: fixed;
+  top: 24px;
+  right: 24px;
+  z-index: 2147483647;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+/* ---- Floating Button ---- */
+#etsy-dl-ext-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  border: none;
+  background: #f1641e;
+  color: #fff;
+  cursor: pointer;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.25);
+  transition: transform 0.15s, box-shadow 0.15s;
+  margin-left: auto;
+  position: relative;
+}
+#etsy-dl-ext-btn:hover {
+  transform: scale(1.08);
+  box-shadow: 0 4px 18px rgba(0,0,0,0.35);
+}
+#etsy-dl-ext-btn:active {
+  transform: scale(0.95);
+}
+
+/* ---- Progress Panel ---- */
+#etsy-dl-ext-panel {
+  position: absolute;
+  top: 60px;
+  right: 0;
+  width: 300px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.18);
+  overflow: hidden;
+  border: 1px solid #e0e0e0;
+}
+
+.etsy-dl-ext-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 14px;
+  background: #f1641e;
+  color: #fff;
+  font-weight: 600;
+  font-size: 14px;
+}
+.etsy-dl-ext-close {
+  background: none;
+  border: none;
+  color: #fff;
+  font-size: 20px;
+  cursor: pointer;
+  padding: 0 2px;
+  line-height: 1;
+}
+.etsy-dl-ext-close:hover {
+  opacity: 0.8;
+}
+
+.etsy-dl-ext-body {
+  padding: 14px;
+}
+
+.etsy-dl-ext-status {
+  margin-bottom: 10px;
+  display: flex;
+  gap: 6px;
+}
+.etsy-dl-ext-status-label {
+  color: #888;
+}
+.etsy-dl-ext-status-value {
+  font-weight: 600;
+  text-transform: capitalize;
+  color: #333;
+}
+
+/* Progress Bar */
+.etsy-dl-ext-progress-bar-container {
+  position: relative;
+  height: 20px;
+  background: #f0f0f0;
+  border-radius: 10px;
+  overflow: hidden;
+  margin-bottom: 10px;
+}
+.etsy-dl-ext-progress-bar {
+  height: 100%;
+  background: linear-gradient(135deg, #f1641e, #e07b3c);
+  border-radius: 10px;
+  transition: width 0.3s ease;
+  width: 0%;
+}
+.etsy-dl-ext-progress-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 11px;
+  font-weight: 600;
+  color: #333;
+}
+
+/* Stats */
+.etsy-dl-ext-stats {
+  margin-bottom: 10px;
+}
+.etsy-dl-ext-stats > div {
+  display: flex;
+  justify-content: space-between;
+  padding: 2px 0;
+  color: #666;
+  font-size: 12px;
+}
+.etsy-dl-ext-stats span:last-child {
+  font-weight: 600;
+  color: #333;
+}
+
+/* Buttons */
+.etsy-dl-ext-download-btn,
+.etsy-dl-ext-cancel-btn {
+  width: 100%;
+  padding: 8px 0;
+  border: none;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.15s;
+}
+.etsy-dl-ext-download-btn {
+  background: #f1641e;
+  color: #fff;
+}
+.etsy-dl-ext-cancel-btn {
+  background: #e74c3c;
+  color: #fff;
+}
+.etsy-dl-ext-download-btn:hover,
+.etsy-dl-ext-cancel-btn:hover {
+  opacity: 0.9;
+}
+
+/* Error List */
+.etsy-dl-ext-error-list {
+  margin-bottom: 10px;
+  max-height: 80px;
+  overflow-y: auto;
+}
+.etsy-dl-ext-error-item {
+  background: #fff3cd;
+  color: #856404;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 11px;
+  margin-bottom: 3px;
+  word-break: break-all;
+}
